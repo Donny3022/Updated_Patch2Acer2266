@@ -10,6 +10,11 @@
 - `update-workbook.ps1`：主腳本（UTF-16LE，不要用記事本另存成其他編碼）
 - `大盤檢查表.xlsm`：你的大盤檢查表，跟上面兩個檔案放同一個資料夾
 
+## 範例輸出
+
+<img width="1101" height="829" alt="螢幕擷取畫面 2026-12-28 015524" src="https://github.com/user-attachments/assets/5e6faf7c-fbde-469b-805e-05825c97f219" />
+
+
 ## 日常使用
 
 交易日晚上約 21:30 後雙擊 `update-workbook.bat`。
