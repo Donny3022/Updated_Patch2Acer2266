@@ -12,7 +12,7 @@
 
 ## 範例輸出
 
-<img width="1101" height="829" alt="螢幕擷取畫面 2026-12-28 015524" src="https://github.com/user-attachments/assets/5e6faf7c-fbde-469b-805e-05825c97f219" />
+<img width="1101" height="829" alt="螢幕擷取畫面 2026-12-28 015524" src="https://github.com/user-attachments/assets/f14fded4-2c96-4810-b123-7b61e768185e" />
 
 
 ## 日常使用
